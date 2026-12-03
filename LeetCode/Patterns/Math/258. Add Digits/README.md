@@ -8,8 +8,8 @@
 Math, Simulation, Number Theory
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 42.5 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
