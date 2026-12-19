@@ -1,6 +1,6 @@
 # 📝 Type of Triangle (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/type-of-triangle)
+🔗 [Problem Link](https://leetcode.com/problems/type-of-triangle/?envType=problem-list-v2&envId=prshgx6i)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
