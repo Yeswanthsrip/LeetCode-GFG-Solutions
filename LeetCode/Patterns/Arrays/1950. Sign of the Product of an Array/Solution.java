@@ -1,12 +1,12 @@
 class Solution {
     public int arraySign(int[] nums) {
-        int c=0;
+        int la=0;
         for(int x:nums){
             if(x<0)
-                c++;
+                la++;
             if(x==0)
                 return 0;
         }
-        return (c%2==0)?1:-1;
+        return (la%2==0)?1:-1;
     }
 }
