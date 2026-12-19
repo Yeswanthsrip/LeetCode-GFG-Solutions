@@ -1,11 +1,12 @@
 class Solution {
     public int arraySign(int[] nums) {
-        long la=1;
+        int c=0;
         for(int x:nums){
-            la *=x;
-            System.out.println(la);
+            if(x<0)
+                c++;
+            if(x==0)
+                return 0;
         }
-        System.out.println(la);
-        return (la>0)?1:(la<0)?-1:0;
+        return (c%2==0)?1:-1;
     }
 }
