@@ -4,6 +4,7 @@ class Solution {
         for(int x:nums){
             la *=x;
         }
+        System.out.println(la);
         return (la>0)?1:(la<0)?-1:0;
     }
 }
